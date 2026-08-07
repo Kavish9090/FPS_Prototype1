@@ -23,14 +23,14 @@ Use a short prefix that matches the kind of work:
 Examples: `feature/reload-animation`, `fix/spawn-point-null`, `docs/update-readme`
 
 ## Before You Submit
-
+ 
 Before opening a Pull Request, make sure:
 
 - Your project builds without errors.
 - You've tested your changes.
 - Your branch is up to date with `main`.
 - You haven't committed unnecessary files (Library, Temp, Logs, builds).
-
+ 
 ## Pull Request Checklist
 
 - [ ] My code follows the project structure.
@@ -47,9 +47,9 @@ Fix enemy patrol bug
 Update README installation steps
 Refactor weapon manager
 ```
-
+ 
 ## Things to Avoid
-
+ 
 - Mixing multiple features in one PR
 - Renaming unrelated files
 - Committing generated Unity files
