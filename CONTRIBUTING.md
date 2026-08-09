@@ -22,7 +22,7 @@ Use a short prefix that matches the kind of work:
 
 Examples: `feature/reload-animation`, `fix/spawn-point-null`, `docs/update-readme`
 
-## Before You Submit
+## Before You Submit (READ THIS)
  
 Before opening a Pull Request, make sure:
 
